@@ -7,7 +7,7 @@ Kerbal Konstructs currently supports only one Type of cfg file for static object
 ### header 
 
 #### Basic Settings
-Entry | Function | Example |  Required | Alternative 
+Entry | Function | Example |  Required | comment
 --- | --- | --- | --- | --- 
 name | internal identification of the model | ksairracearrowpole1 | yes | can be computed out of the title
 title | human readable identification | Race Arrows Pole 1 | yes | you need this in the static editor
@@ -16,9 +16,27 @@ category | model category in the editor  | Air-racing | no | highly recommended 
 Author | Name of the models Creator | AlphaAsh | no | 
 manufacturer |  | KashCorp  |no | 
 description | some descition about this model | Race this way | no | recommended. 
+keepConvex | keep the models colliders ( compute new when missing or "no" ) | yes | no | 
+
+#### Kaunchsite default settings
+These are the default settings, when a model is made a launchsite. they are optional, but recommended, If you intend to use a static as an launchsite, because the spawn_transform is impossible to guess.
+
+Entry | Function | Example |  Required 
+--- | --- | --- | --- 
+DefaultLaunchPadTransform | name of the launch tranform, when the facility is placed as a launchsite | ksidehelipadbasic_spawn | no
+DefaultLaunchSiteLength | max length of launched vessels | 20 | no
+DefaultLaunchSiteWidth | max width of launched vessels | 20 | no
 
 #### Facility Default-Settings
-These settings are the default values, if an model is placed later on and prefill the settings from the instance
+These settings are the default values, if an model is placed later on and prefill the settings from the instance. These settings might be become depricated in the future. 
+
+Entry | Function | Example |  Required 
+--- | --- | --- | --- 
+DefaultFacilityType | default facility type when placed | FuelTanks | no 
+DefaultStaffMax | maximum count of kerbal resources | 0  | no
+LqFMax | maximum Liquid Fuel |  5000 | no
+OxFMax  |  max oxidizer |  123 | no
+MoFMax  | max monopropellant |  0 | no
 
 
 #### unused settings
