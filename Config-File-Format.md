@@ -1,8 +1,26 @@
 ## Introduction
 
-Kerbal Konstructs currently supports only one Type of cfg file for static objects, But it is best praktice to seperate the Model defining configuration and the placement configuration into different files. 
+Kerbal Konstructs currently supports only one Type of cfg file for static objects, But it is best praktice to seperate the Model defining configuration and the placement configuration into different files.
 
 ## Model defining config
+
+example of an model defining config:
+
+    STATIC
+    {
+        name = kshelipadbasic
+        mesh = ksidehelipadbasic.mu
+        author = AlphaAsh
+        title = Basic Helipad
+        category = Helipads
+        manufacturer = KashCorp
+        description = Helicopters pancake on it.
+        cost = 25000
+        DefaultLaunchPadTransform = ksidehelipadbasic_spawn
+        DefaultLaunchSiteLength = 20
+        DefaultLaunchSiteWidth = 20
+    }
+
 
 ### header 
 
