@@ -67,4 +67,4 @@ DefaultFacilityCraftCapacity | how many crafts a hangar can store | 2 | no
 
 #### Instances
 Instances are optional an can be moved to an own cfg file.
-see: 
+see: [Instance Config](https://github.com/GER-Space/Kerbal-Konstructs/wiki/Instance-Config-File-Format)
