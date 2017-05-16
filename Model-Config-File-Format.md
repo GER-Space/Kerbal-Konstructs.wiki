@@ -20,6 +20,10 @@ example of an model defining config:
         DefaultLaunchSiteLength = 20
         DefaultLaunchSiteWidth = 20
     }
+    Instances
+	{ ...
+          ...
+        }
 
 
 ### header 
@@ -52,19 +56,15 @@ Entry | Function | Example |  Required
 --- | --- | --- | --- 
 DefaultFacilityType | default facility type when placed | FuelTanks | no 
 DefaultStaffMax | maximum count of kerbal resources | 0  | no
+DefaultProductionRateMax | | 1.0 | no
+DefaultScienceOMax | how much science points could be stored | 20 | no
+DefaultFundsOMax | how much funds can be stored | 20000 | no
 LqFMax | maximum Liquid Fuel |  5000 | no
 OxFMax  |  max oxidizer |  123 | no
 MoFMax  | max monopropellant |  0 | no
+DefaultFacilityMassCapacity | Maximum weight of a craft to store in a Hangar | 25 | no
+DefaultFacilityCraftCapacity | how many crafts a hangar can store | 2 | no
 
-
-#### unused settings
-Entry | Function | Example | required
---- | --- | --- | ---
-cost | price for deploying this model??? | 4000 | no
-module  | unknown | Part  | no
-static | unknown | true | no
-
-
-
-
-## Instance Definition
+#### Instances
+Instances are optional an can be moved to an own cfg file.
+see: 
