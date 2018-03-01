@@ -1,5 +1,5 @@
 | Material | Shader name | texture | color value
-|----------------------|-------------------------|----------------------|--------------------------------|
+|----------------------|-------------------------|---------------------|----------------------------|
 apollo_cinderblocks_01 | KSP/Scenery/Bumped | apollo_cinderblocks_01 | RGBA(1.000, 1.000, 1.000, 1.000) 
  apollo_cinderblocks_02 | KSP/Scenery/Bumped | apollo_cinderblocks_02 | RGBA(0.779, 0.779, 0.779, 1.000)
  apollo_cinderblocks_02 | KSP/Scenery/Diffuse | apollo_cinderblocks_02 | RGBA(0.627, 0.627, 0.627, 1.000)
