@@ -31,7 +31,7 @@ example of an model defining config:
 #### Basic Settings
 Entry | Function | Example |  Required | comment
 --- | --- | --- | --- | --- 
-name | internal identification of the model | ksairracearrowpole1 | yes | can be computed out of the title
+name | internal unique identification of the model | ksairracearrowpole1 | yes | no funny thinks like _ or space or slashes
 title | human readable identification | Race Arrows Pole 1 | yes | you need this in the static editor
 mesh | the used 3d model | ksairracearrowpole1.mu | yes | 
 category | model category in the editor  | Air-racing | no | highly recommended for better filtering
