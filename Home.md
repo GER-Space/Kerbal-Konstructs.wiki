@@ -8,6 +8,7 @@
 ### Documentation of Static Modules:
 The following Modules a static object can have:
 * [AnimateOnSunRise](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-AnimateOnSunRise)
+* [AnimateOnClick](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-AnimateOnClick)
 
 ### MapDecal
 
