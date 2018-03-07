@@ -4,7 +4,7 @@ this module plays a soundfile (in a loop). For ambient sounds use the invisible 
     {
         // Mandatory, always the same
         namespace = KerbalKonstructs
-        name = AnimateOnClick
+        name = AudioPlayer
 
         // Mandatory
         audioClip = <name> // the sound file you want to play
