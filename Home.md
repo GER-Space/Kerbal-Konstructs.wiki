@@ -15,7 +15,9 @@ The following Modules a static object can have:
 * [GrasColor](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-GrasColor)
 
 ### MapDecal
-
+Terrain Editing.
+* [DecalMaps](https://github.com/GER-Space/Kerbal-Konstructs/wiki/MapDecal:-DecalMaps)
+* [Editor](https://github.com/GER-Space/Kerbal-Konstructs/wiki/MapDecal:-Editor)
 
 ### misc modder resources:
 * [Shader in KSP1.3](https://github.com/GER-Space/Kerbal-Konstructs/wiki/Shaders-in-KSP)
