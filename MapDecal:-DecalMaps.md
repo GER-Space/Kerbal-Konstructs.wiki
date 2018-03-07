@@ -2,7 +2,7 @@ You can define custom height and color maps for the usage in the MapDecalEditor.
 
 HeighMaps are black-white images. 
 
-Colormaps can use any color. Alpha channels are unsupported.
+Colormaps can use any color. Alpha channel is supported and transparent areas are not rendered
 
 
     KK_DecalsMap
