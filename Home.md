@@ -1,2 +1,17 @@
 # Welcome to the Kerbal-Konstructs wiki!
 
+### Creation of static buildings. 
+
+* [Model definition](https://github.com/GER-Space/Kerbal-Konstructs/wiki/Model-Config-File-Format)
+
+
+### Documentation of Static Modules:
+The following Modules a static object can have:
+* [AnimateOnSunRise](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-AnimateOnSunRise)
+
+### MapDecal
+
+
+### misc modder resources:
+* [Shader in KSP1.3](https://github.com/GER-Space/Kerbal-Konstructs/wiki/Shaders-in-KSP)
+* [KSC material names and internal Textures](https://github.com/GER-Space/Kerbal-Konstructs/wiki/KSC-materials-and-internal-textures)
