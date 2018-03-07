@@ -1,4 +1,6 @@
-MapDecals are a way to alter the terrain of planets through image (map) files.  Black parts of a heighmap define the base altitude and white parts the maximum elevation (can be negative). gray values the area in between
+MapDecals are a way to alter the terrain of planets through image (map) files.  Black parts of a heighmap define the base altitude and white parts the maximum elevation (can be negative). gray values the area in between.
+
+All new MapDecals will be saved in the NewInstances Folder and can be moved elsewhere and renamed. 
 
 The minimum a MapDecal needs is a Heighmap. Everything else is optional:
 
