@@ -2,6 +2,8 @@
 
 Kerbal Konstructs currently supports only one Type of cfg file for static objects, But it is best praktice to seperate the Model defining configuration and the placement configuration into different files.
 
+One model can have zero or more static modules (the same type with different parameters is also supported). 
+
 ## Model defining config
 
 example of an model defining config:
@@ -19,11 +21,20 @@ example of an model defining config:
         DefaultLaunchPadTransform = ksidehelipadbasic_spawn
         DefaultLaunchSiteLength = 20
         DefaultLaunchSiteWidth = 20
+
+
+     // optional modules
+     Module {
+        namespace = <ModuleNameSpace> // required
+        name = <Modulename>
+        parameter1 = value1
+        ...
+     }
+     Module {
+     .....
     }
-    Instances
-	{ ...
-          ...
-        }
+    }
+
 
 
 ### header 
