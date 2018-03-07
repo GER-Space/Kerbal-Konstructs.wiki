@@ -4,6 +4,14 @@ Kerbal Konstructs currently supports only one Type of cfg file for static object
 
 One model can have zero or more static modules (the same type with different parameters is also supported). 
 
+Static Modules currently are:
+* [AdvancedTextures](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-AdvancedTextures)
+* [AnimateOnClick](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-AnimateOnClick)
+* [AnimateOnSunRise](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-AnimateOnSunRise)
+* [AudioPlayer](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-AudioPlayer)
+* [FlagDecal](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-FlagDecal)
+* [GrasColor](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-GrasColor)
+
 ## Model defining config
 
 example of an model defining config:
