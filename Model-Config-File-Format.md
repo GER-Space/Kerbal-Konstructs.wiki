@@ -11,6 +11,7 @@ Static Modules currently are:
 * [AudioPlayer](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-AudioPlayer)
 * [FlagDecal](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-FlagDecal)
 * [GrasColor](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-GrasColor)
+* [AutoKourse](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-AutoKourse)
 
 ## Model defining config
 
