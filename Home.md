@@ -13,6 +13,7 @@ The following Modules a static object can have:
 * [AudioPlayer](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-AudioPlayer)
 * [FlagDecal](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-FlagDecal)
 * [GrasColor](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-GrasColor)
+* [AutoKourse](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-AutoKourse)
 
 ### MapDecal
 Terrain Editing.
