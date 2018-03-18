@@ -9,4 +9,9 @@ This modules animates Antenna models the same way as the Stock Squad Dishes. You
         // Mandatory
         RotationTrasform = <name> // The name of the transform for controlling th rotation
         ElevationTransform = <name> // the transform which will controll the angle above the ground
+        // Optional Parameters
+        MaxSpeed = 10
+        FakeTimeWarp =  1
+        MaxElevation = 10
+        MinElevation = 90
     }
