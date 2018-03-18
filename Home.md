@@ -14,6 +14,8 @@ The following Modules a static object can have:
 * [FlagDecal](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-FlagDecal)
 * [GrasColor](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-GrasColor)
 * [AutoKourse](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-AutoKourse)
+* [RunwayPapi](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-RunwayPapi)
+* [DishAnimate](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-DishAnimate)
 
 ### MapDecal
 Terrain Editing.
