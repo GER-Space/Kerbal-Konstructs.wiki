@@ -13,17 +13,17 @@ Any Parameter not specified will be ignored, so only use these you need
         name = AdvancedTextures
 
         // Optional
-        newShader = null;         // name of the shader which should be used
+        newShader = <shadername>         // name of the shader which should be used
 
-        transforms = "Any";       // on which meshes the changes should be made, default is everywhere
-        _MainTex = null;          // texture
-        _BumpMap = null;          // normal map
-        _ParallaxMap = null;      // height map
-        _Emissive = null;         // legacy shader  U4 name for emissive map
-        _EmissionMap = null;      // U5 std shader name for emissive map
-        _MetallicGlossMap = null; // U5 metallic (standard shader)
-        _OcclusionMap = null;     // ambient occlusion
-        _SpecGlossMap = null;     // U5 metallic map (standard shader - spec gloss setup)
+        transforms = Any       // on which meshes the changes should be made, default is everywhere
+        _MainTex = <name>          // texture
+        _BumpMap = <name>          // normal map
+        _ParallaxMap = <name>      // height map
+        _Emissive = <name>         // legacy shader  U4 name for emissive map
+        _EmissionMap = <name>      // U5 std shader name for emissive map
+        _MetallicGlossMap = <name> // U5 metallic (standard shader)
+        _OcclusionMap = <name>     // ambient occlusion
+        _SpecGlossMap = <name>     // U5 metallic map (standard shader - spec gloss setup)
 
         BuiltinIndex = 0         // set this to something higher, if there is more than one texture with the same name.
     }
