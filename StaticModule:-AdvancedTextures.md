@@ -24,4 +24,6 @@ Any Parameter not specified will be ignored, so only use these you need
         _MetallicGlossMap = null; // U5 metallic (standard shader)
         _OcclusionMap = null;     // ambient occlusion
         _SpecGlossMap = null;     // U5 metallic map (standard shader - spec gloss setup)
+
+        BuiltinIndex = 0         // set this to something higher, if there is more than one texture with the same name.
     }
