@@ -4,7 +4,7 @@ This module plays a sets the digits on a runway to the heading.
     MODULE
     {
         // Mandatory, always the same
-        namespace = KerbalKonstructs
+        namespace = BWStatics
         name = AutoKourse
 
         // Optional
