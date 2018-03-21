@@ -5,7 +5,7 @@ This module plays a sets the digits on a runway to the heading.
     {
         // Mandatory, always the same
         namespace = BWStatics
-        name = AutoKourse
+        name = AutoKourseModule
 
         // Optional
         digit0Name = digit0_obj  // name of the first digit
