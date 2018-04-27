@@ -14,6 +14,7 @@ Static Modules currently are:
 * [AutoKourse](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-AutoKourse)
 * [RunwayPapi](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-RunwayPapi)
 * [DishAnimate](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-DishAnimate)
+* [PadSmoke](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-PadSmoke)
 
 ## Model defining config
 
