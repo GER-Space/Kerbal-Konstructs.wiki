@@ -16,6 +16,8 @@ The following Modules a static object can have:
 * [AutoKourse](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-AutoKourse)
 * [RunwayPapi](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-RunwayPapi)
 * [DishAnimate](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-DishAnimate)
+* [PadSmoke](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-PadSmoke)
+
 
 ### MapDecal
 Terrain Editing.
