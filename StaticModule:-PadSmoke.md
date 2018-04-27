@@ -1,0 +1,16 @@
+This module will setup the smoke effect on the Luanchpad. The Collider <smokeReceiverName> will be under the rocket to collect the smoke.
+The trasforms <smokeEmittersNames> will be the places where the smoke emitters are setup. 
+  
+Note: the emitter transforms blow the smoke in the z-Axis (blue arrow) 
+Note2: As seperators for the emitter names can be "," or ";" used
+
+    MODULE
+    {
+        // Mandatory, always the same
+        namespace = KerbalKonstructs
+        name = PadSmoke
+
+        // Mandatory
+        smokeReceiverName =  suck_here  // name of the collider which will collect the smoke
+        smokeEmittersNames = blow_here, blow_here_too // names of the transforms which will emit the snoke
+    }
