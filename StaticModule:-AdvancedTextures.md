@@ -14,6 +14,7 @@ Any Parameter not specified will be ignored, so only use these you need
 
         // Optional
         newShader = <shadername>         // name of the shader which should be used
+        newMaterial = <Materialname>    // when set this overrides any other setting. It will replance the materials with a other on. 
 
         transforms = Any       // on which meshes the changes should be made, default is everywhere
         _MainTex = <name>          // texture
