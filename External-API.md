@@ -24,6 +24,6 @@ Returns the human readable model titel for a static. Usable for displaying a lis
 
 Sets the maximum placement range of the reduced set statics editor, which is callable through the API (SpawnObject)
 
-* `public static GameObject GetGameObject(string uuid)`
+* `public static GameObject GetGameObject(string uuid)`  (>=v1.4.5.2)
 
 Returns the GameObject of the static with the specified uuid
