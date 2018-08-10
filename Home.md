@@ -25,5 +25,6 @@ Terrain Editing.
 * [Editor](https://github.com/GER-Space/Kerbal-Konstructs/wiki/MapDecal:-Editor)
 
 ### Misc modder resources:
+* [External API Calls provided by KK](https://github.com/GER-Space/Kerbal-Konstructs/wiki/External-API)
 * [Shader in KSP1.3](https://github.com/GER-Space/Kerbal-Konstructs/wiki/Shaders-in-KSP)
 * [KSC material names and internal Textures](https://github.com/GER-Space/Kerbal-Konstructs/wiki/KSC-materials-and-internal-textures)
