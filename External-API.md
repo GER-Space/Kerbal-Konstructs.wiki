@@ -23,3 +23,7 @@ Returns the human readable model titel for a static. Usable for displaying a lis
 * `public static void SetEditorRange(float newRange)`
 
 Sets the maximum placement range of the reduced set statics editor, which is callable through the API (SpawnObject)
+
+* `public static GameObject GetGameObject(string uuid)`
+
+Returns the GameObject of the static with the specified uuid
