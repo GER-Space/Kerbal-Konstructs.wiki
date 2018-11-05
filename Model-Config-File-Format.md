@@ -16,6 +16,7 @@ Static Modules currently are:
 * [RunwayPapi](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-RunwayPapi)
 * [DishAnimate](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-DishAnimate)
 * [PadSmoke](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-PadSmoke)
+* [WaterSurface](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-WaterSurface)
 
 ## Model defining config
 
