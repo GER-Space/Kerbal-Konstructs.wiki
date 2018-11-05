@@ -8,6 +8,7 @@ Static Modules currently are:
 * [AdvancedTextures](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-AdvancedTextures)
 * [AnimateOnClick](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-AnimateOnClick)
 * [AnimateOnSunRise](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-AnimateOnSunRise)
+* [AnimateOnTrigger](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-AnimateOnTrigger)
 * [AudioPlayer](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-AudioPlayer)
 * [FlagDecal](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-FlagDecal)
 * [GrasColor](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-GrasColor)
