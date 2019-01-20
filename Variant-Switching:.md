@@ -10,27 +10,44 @@ Rules:
 2. If no variant is specified, the model will be used as-is.
 3. Nothing needs to be specified, except for a name. 
 
+
+
+
+
 `
 
 
-	VARIANT 
-	{
-		name = SuperTest
-		newMeshName = threshold6
-	}
+	// first one is the default 
 	VARIANT 
 	{
 		name = DisableTest
-		deactiateTransforms = default
+		deactiateTransforms = default    // , seperated list of transforms to disable
 	}
+
+	// Variant with everathing enabled and no fancy stuff happening
+	VARIANT 
+	{
+		name = AllOn
+		
+	}
+
+	// Mesh switching... be warned all static modules will try to apply thier config
+	VARIANT 
+	{
+		name = SwtichTest
+		newMeshName = threshold6    // name of the .mu what to spawn instead
+	}
+
+    // Texture replacing Demo
 	VARIANT 
 	{
 		name = TextureTest
-		TextureSet
-		{		`
-			transforms = default
-			texture = BUILTIN:/ksc_exterior_terrain_ground
-		       color = 0.}`64,0.73,0.171,0.728999972
+		// There can be many texture sets
+		TextureSet   
+		{		
+			transforms = default                             // , seperated list of transforms to alter
+			texture = BUILTIN:/ksc_exterior_terrain_ground   // Optional new texture
+			color = 0.64,0.73,0.171,0.728999972				// Optional new base color
 		}
 	}	
 
