@@ -3,7 +3,7 @@
 ### Creation of static buildings. 
 
 * [Model definition](https://github.com/GER-Space/Kerbal-Konstructs/wiki/Model-Config-File-Format)
-
+* [Model Variant switching](https://github.com/GER-Space/Kerbal-Konstructs/wiki/Variant-Switching:)
 
 ### Documentation of Static Modules:
 The following Modules a static object can have:
