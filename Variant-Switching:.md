@@ -11,50 +11,29 @@ Rules:
 3. Nothing needs to be specified, except for a name. 
 
 `
-  STATIC
-  {
-	mesh = KKflagDemo.mu
-	module = Part
-	scale = 1
-	static = true
-	DefaultLaunchPadTransform = 
-	author = Spanner
-	title = Billboard with mission flag
-	category = none
-	cost = 0
-	manufacturer = SM Marine
-	description = KKflagDemo A billboard featuring your mission flag
-	name = KKflagDemo
-	DefaultFacilityType = none
-	keepConvex =  true
+
 
 	VARIANT 
 	{
-		name = newMesh
+		name = SuperTest
 		newMeshName = threshold6
 	}
 	VARIANT 
 	{
-		name = DisablePartsTest
+		name = DisableTest
 		deactiateTransforms = default
 	}
 	VARIANT 
 	{
 		name = TextureTest
 		TextureSet
-		{		
+		{		`
 			transforms = default
 			texture = BUILTIN:/ksc_exterior_terrain_ground
-			color = 0.64,0.73,0.171,0.728999972
+		       color = 0.}`64,0.73,0.171,0.728999972
 		}
-		TextureSet
-		{		
-			transforms = Something_else
-			texture = newTexture
-		}
+	}	
 
-	}
-}
-`
+
 
 
