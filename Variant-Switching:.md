@@ -16,7 +16,23 @@ Rules:
 
 `
 
-
+    
+    STATIC
+    {
+	mesh = KKflagDemo.mu
+	module = Part
+	scale = 1
+	static = true
+	DefaultLaunchPadTransform = 
+	author = Spanner
+	title = Billboard with mission flag with variants
+	category = none
+	cost = 0
+	manufacturer = SM Marine
+	description = A billboard featuring your mission flag
+	name = KKVariantsDemo
+	DefaultFacilityType = none
+	keepConvex =  true
 	// first one is the default 
 	VARIANT 
 	{
