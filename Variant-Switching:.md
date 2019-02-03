@@ -37,7 +37,7 @@ Rules:
 	VARIANT 
 	{
 		name = DisableTest
-		deactiateTransforms = default    // , seperated list of transforms to disable
+		deactivateTransforms = default    // , seperated list of transforms to disable
 	}
 
 	// Variant with everathing enabled and no fancy stuff happening
