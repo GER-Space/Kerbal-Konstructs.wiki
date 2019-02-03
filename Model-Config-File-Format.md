@@ -32,6 +32,7 @@ example of an model defining config:
         manufacturer = KashCorp
         description = Helicopters pancake on it.
         cost = 25000
+        impactThreshold = 1000
         DefaultLaunchPadTransform = ksidehelipadbasic_spawn
         DefaultLaunchSiteLength = 20
         DefaultLaunchSiteWidth = 20
@@ -64,6 +65,7 @@ Author | Name of the models Creator | AlphaAsh | no |
 manufacturer |  | KashCorp  |no | 
 description | some descition about this model | Race this way | no | recommended. 
 keepConvex | keep the models colliders ( compute new when missing or "no" ) | yes | no | 
+impactThreshold | how much force the building can resist before exploding | 2000 | no | default is 1000 
 
 #### Launchsite default settings
 These are the default settings, when a model is made a launchsite. they are optional, but recommended, If you intend to use a static as an launchsite, because the spawn_transform is impossible to guess.
