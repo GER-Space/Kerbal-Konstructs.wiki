@@ -29,5 +29,6 @@ Terrain Editing.
 ### Misc modder resources:
 * [External API Calls provided by KK](https://github.com/GER-Space/Kerbal-Konstructs/wiki/External-API)
 * [Shader in KSP1.3](https://github.com/GER-Space/Kerbal-Konstructs/wiki/Shaders-in-KSP)
-* [KSC material names and internal Textures](https://github.com/GER-Space/Kerbal-Konstructs/wiki/KSC-materials-and-internal-textures)
+* [KSC material names and internal Textures 1.3](https://github.com/GER-Space/Kerbal-Konstructs/wiki/KSC-materials-and-internal-textures)
+* [KSC material names and internal Textures 1.8](https://github.com/GER-Space/Kerbal-Konstructs/wiki/KSC-Materials-with-KSP-1.8)
 * [BUILTIN:// Texture names](https://github.com/GER-Space/Kerbal-Konstructs/wiki/Builtin-Textures)
