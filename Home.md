@@ -33,3 +33,4 @@ Terrain Editing.
 * [KSC material names and internal Textures 1.3](https://github.com/GER-Space/Kerbal-Konstructs/wiki/KSC-materials-and-internal-textures)
 * [KSC material names and internal Textures 1.8](https://github.com/GER-Space/Kerbal-Konstructs/wiki/KSC-Materials-with-KSP-1.8)
 * [BUILTIN:// Texture names](https://github.com/GER-Space/Kerbal-Konstructs/wiki/Builtin-Textures)
+* [BUILTIN:// Texture names in KSP 1.8](https://github.com/GER-Space/Kerbal-Konstructs/wiki/Builtin-Textures-for-KSP-1.8)
