@@ -1,4 +1,8 @@
- | Material | Shader name | texture (tiling) | color value
+You can find the list in a better format here:
+
+https://github.com/GER-Space/Kerbal-Konstructs/raw/master/Docs/KSC%20Materials.xlsx 
+
+| Material | Shader name | texture (tiling) | color value
 |---------|----------|------------|-------------------|
  apollo_cinderblocks_01 | KSP/Scenery/Bumped | _MainTex: VAB_Bricks_d ;  (0.2, 0.2) _BumpMap: VAB_Bricks_n ;  (0.2, 0.2)  | RGBA(0.642, 0.642, 0.642, 1.000)
  apollo_cinderblocks_02 | KSP/Scenery/Bumped | _MainTex: apollo_cinderblocks_02 ;  (0.5, 0.5) _BumpMap: cinderblocks_Normal ;  (0.5, 0.5)  | RGBA(0.779, 0.779, 0.779, 1.000)
