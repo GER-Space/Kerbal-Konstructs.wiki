@@ -24,7 +24,7 @@ Exammple module:
     {
         // Mandatory, always the same
         namespace = KerbalKonstructs
-        name = GrasColor
+        name = GrassColor2
 
         // Mandatory
         GrasMeshName = name of the mesh where it should be applied
