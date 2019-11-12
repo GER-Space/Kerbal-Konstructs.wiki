@@ -27,7 +27,7 @@ Exammple module:
         name = GrassColor2
 
         // Mandatory
-        GrasMeshName = name of the mesh where it should be applied
+        GrassMeshName = name of the mesh where it should be applied
 
 
         DefaultNearGrassTexture = BUILTIN:/terrain_grass00_new // the texture to use when near
