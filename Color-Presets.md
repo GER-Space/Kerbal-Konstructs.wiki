@@ -2,6 +2,8 @@ You can define Color Presets for the GrassColor modules. There are two types:
 
 One for the legacy GrasColor (one s only) and one for the new GrassColor2 Module:
 
+You can put these entries anywhere in a .cfg File within the GameData Folder.
+
 **GrasColor:**
 
     KK_ColorPreset
