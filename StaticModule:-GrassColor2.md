@@ -29,7 +29,9 @@ Exammple module:
         // Mandatory
         GrassMeshName = name of the mesh where it should be applied
 
-
+        // 
+        // everything below is optional. What is not defined gets the default parameter
+        //
         DefaultNearGrassTexture = BUILTIN:/terrain_grass00_new // the texture to use when near
         DefaultNearGrassTiling = 1  // the tiling for near grass
 
