@@ -4,6 +4,8 @@
 
 * [Model definition](https://github.com/GER-Space/Kerbal-Konstructs/wiki/Model-Config-File-Format)
 * [Model Variant switching](https://github.com/GER-Space/Kerbal-Konstructs/wiki/Variant-Switching:)
+* [Texture Presets] (https://github.com/GER-Space/Kerbal-Konstructs/wiki/Texture-Presets)
+* [Color Presets] (https://github.com/GER-Space/Kerbal-Konstructs/wiki/Color-Presets)
 
 ### Documentation of Static Modules:
 The following Modules a static object can have:
