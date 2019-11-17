@@ -31,14 +31,30 @@ Exammple module:
 
 
         DefaultNearGrassTexture = BUILTIN:/terrain_grass00_new // the texture to use when near
-        DefaultFarGrassTexture = BUILTIN:/terrain_grass00_new_detail // the texture to use when far
-        DefaultTarmacTexture = BUILTIN:/ksc_exterior_terrain_asphalt // white areas in the blendmask use that. at the ksc this is the concrete, but can be anything
-        DefaultBlendMaskTexture = BUILTIN:/blackSquare   // the blend mask to use... all black means no concrete
-
         DefaultNearGrassTiling = 1  // the tiling for near grass
+
+        DefaultFarGrassTexture = BUILTIN:/terrain_grass00_new_detail // the texture to use when far
         DefaultFarGrassTiling = 1    // the tiling for far grass
         DefaultFarGrassBlendDistance = 100 // distance in meters where the neargrass texture should be blended into the far grass texture
+
+
+        DefaultTarmacTexture = BUILTIN:/ksc_exterior_terrain_asphalt // red areas in the blendmask use that. at the ksc this is the concrete, but can be anything (if texture three and four are empty it is the white area)
         DefaultTarmacTiling = 10, 10  // the tiling of the secondary texture (concrete or something else)
+        DefaultTarmacColor = 1,1,1,1  // Default Color for concrete Texture
+        DefaultTarmacTileRandom = False // Should be the secondary Texture be random tiled
+
+        DefaultBlendMaskTexture = BUILTIN:/blackSquare   // the blend mask to use... all black means no concrete
+
+        DefaultThirdTexture =  // third texture name
+        DefaultThirdTextureColor = 0,0,0,0  // set to 1,1,1,1 to activate the texture, the alpha channel controls the obacity
+        DefaultThirdTextureTiling = 1  // Tiling parameter as above 
+        DefaultThirdTextureTileRandom = False // same as Tarmac
+
+        DefaultFourthTexture =   // see above
+        DefaultFourthTextureColor = 0,0,0,0 // see above
+        DefaultFourthTextureTiling = 1 // see above
+        DefaultFourthTextureTileRandom = False // see above
+
 
 
     } 
