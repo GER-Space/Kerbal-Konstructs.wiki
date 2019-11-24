@@ -13,7 +13,7 @@ This module plays a animation when the static object is clicked with the mouse
 
         // Optional
         HighlightOnHover = True// should the object lightened up when the mouse goes over it
-        animationSpeed = 1f // Animation speed 
+        animationSpeed = 1 // Animation speed 
 
         playSound = false // should also a sound be played
         soundFile =   // manditory if above is set to true
