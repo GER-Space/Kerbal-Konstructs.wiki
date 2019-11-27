@@ -4,17 +4,25 @@ You can access builtin textures as listed [here](https://github.com/GER-Space/Ke
 
 All original KSC buildings use this module by default
 
-This module takes 4 textures: 
+This module takes 6 textures: 
 1. NearGrass  : Texture of the Grass surface when less than benddistance away
 2. FarGrass   : Texture of the Grass surface when more than benddistance away
-3. Tarmac     : The Concrete Texture at the KSC
-4. BlendMask  : Black areas in this texture are grass, while white areas are concrete...
+3. BlendMask  : Black areas in this texture are grass, red areas are tarmac
+4. Tarmac     : The Concrete Texture at the KSC (red areas in the blendMask)
+5. ThirdTexture: Optional third texture (green areas in the blendMask)
+5. FourthTexture: Optional fourth texture (blue areas in the blendMask)
 
 Notes: 
 
 You don't have to use concrete as the secondary texture. 
+The Alpha channel in the Tarmac-, third- and fourth- Texture defines the intensity of the blend. 
 
-The TarmacColor is not implemented yet. (because the original KSC shader is broken
+You can mix colors in the blendmask: if one color is below max, it is blended by the intensity over the other. 
+
+Blending priority: BackGround: Grass --> Tarmac --> Thirth --> Fourth
+
+
+
 
 
 
