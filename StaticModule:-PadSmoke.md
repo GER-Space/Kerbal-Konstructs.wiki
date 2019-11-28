@@ -7,7 +7,7 @@ Note2: As seperators for the emitter names can be "," or ";" used
 
 Available smoke types: KKPadSmoke1, PadSmokeLvl2, PadSmokeLvl3
 
-The custom KKPadSmoke1 is in the directiony KerballKonstructs\Assets\Smoke
+The custom KKPadSmoke1 is in the directory KerballKonstructs\Assets\Smoke
 
 
     MODULE
