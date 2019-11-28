@@ -13,4 +13,7 @@ Note2: As seperators for the emitter names can be "," or ";" used
         // Mandatory
         smokeReceiverName =  suck_here  // name of the collider which will collect the smoke
         smokeEmittersNames = blow_here, blow_here_too // names of the transforms which will emit the snoke
+
+       // Optional
+       smokeName = your_cool_custom_smoke  // defaults to: KKPadSmoke1 
     }
