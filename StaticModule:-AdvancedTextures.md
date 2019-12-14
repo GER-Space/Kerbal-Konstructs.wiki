@@ -13,11 +13,12 @@ Any Parameter not specified will be ignored, so only use these you need
         name = AdvancedTextures
 
         // Optional
+        transforms = Any       // on which meshes the changes should be made, default is everywhere
         newShader = <shadername>         // name of the shader which should be used
         newMaterial = <Materialname>    // when set this overrides any other setting. It will replance the materials with a other one. 
                                         // You can find in the wiki the list of the MaterialNames
+        _Color = 1,1,1,1   // new color values for the _Color field
 
-        transforms = Any       // on which meshes the changes should be made, default is everywhere
         _MainTex = <name>          // texture
         _BumpMap = <name>          // normal map
         _ParallaxMap = <name>      // height map
