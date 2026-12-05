@@ -17,6 +17,7 @@ The following Modules a static object can have:
 * [FlagDecal](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-FlagDecal)
 * [GrasColor](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-GrasColor)
 * [GrassColor2](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-GrassColor2)
+  * [Third and fourth texture (grass and terrain shader)](https://github.com/GER-Space/Kerbal-Konstructs/wiki/Shader:-Third-and-Fourth-Texture)
 * [AutoKourse](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-AutoKourse)
 * [RunwayPapi](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-RunwayPapi)
 * [DishAnimate](https://github.com/GER-Space/Kerbal-Konstructs/wiki/StaticModule:-DishAnimate)

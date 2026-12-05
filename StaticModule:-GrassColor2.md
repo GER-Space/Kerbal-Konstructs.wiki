@@ -21,6 +21,8 @@ You can mix colors in the blendmask: if one color is below max, it is blended by
 
 Blending priority: BackGround: Grass --> Tarmac --> Thirth --> Fourth
 
+More about the third and fourth texture, also in the terrain shader: [Third and fourth texture](https://github.com/GER-Space/Kerbal-Konstructs/wiki/Shader:-Third-and-Fourth-Texture)
+
 
 
 
